@@ -15,7 +15,8 @@
     "start": "cross-env NODE_OPTIONS=--no-deprecation next start",
     "test": "pnpm run test:int && pnpm run test:e2e",
     "test:e2e": "cross-env NODE_OPTIONS=\"--no-deprecation --import=tsx/esm\" playwright test --config=playwright.config.ts",
-    "test:int": "cross-env NODE_OPTIONS=--no-deprecation vitest run --config ./vitest.config.mts"
+    "test:int": "cross-env NODE_OPTIONS=--no-deprecation vitest run --config ./vitest.config.mts",
+    "prepare": "husky"
   },
   "dependencies": {
     "@payloadcms/db-mongodb": "3.96.0",
@@ -32,6 +33,8 @@
     "sharp": "0.35.4"
   },
   "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@eslint/eslintrc": "^3.3.7",
     "@playwright/test": "1.63.0",
     "@testing-library/react": "16.3.0",
@@ -41,6 +44,7 @@
     "@vitejs/plugin-react": "4.5.2",
     "eslint": "^9.16.0",
     "eslint-config-next": "16.4.6",
+    "husky": "^9.1.7",
     "jsdom": "28.0.0",
     "prettier": "^3.4.2",
     "tsx": "4.23.15",
