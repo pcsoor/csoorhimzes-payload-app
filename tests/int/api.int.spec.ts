@@ -5,7 +5,7 @@ import { describe, it, beforeAll, expect } from 'vitest'
 
 let payload: Payload
 
-describe.skip('API', () => {
+describe('API', () => {
   beforeAll(async () => {
     const payloadConfig = await config
     payload = await getPayload({ config: payloadConfig })
